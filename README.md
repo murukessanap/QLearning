@@ -1,0 +1,1 @@
+Frozen Lake environment learned with simple Q table updates by Q Learning. Use infer program to use the learned Q table to see the result. Use the main program to learn the Q table by interacting with the environment.
